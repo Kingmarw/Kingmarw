@@ -43,8 +43,8 @@
 
 | المشروع | الوصف | الرابط |
 |---|---|---|
-| 🌐 Portfolio Website | Dark Mode + Glassmorphism | https://kingmarw.vercel.app |
-| 📚 elqaisar academy | php - html - css - js - tailwindcss | https://elqaisaracademy.com |
+| Portfolio Website | Dark Mode + Glassmorphism | https://kingmarw.vercel.app |
+| TaskMaster Cli | python | [Link](https://github.com/Kingmarw/TaskMaster-CLi) |
 
 ---
 
